@@ -1,4 +1,4 @@
-# RAGOps test suite 20261128T080750Z
+# RAGOps test suite 20261128T082206Z
 
 golden questions: 35 of 39 (Batch B included: False) · runs: 2 · seed 42 · page tolerance ±1
 
@@ -8,23 +8,20 @@ golden questions: 35 of 39 (Batch B included: False) · runs: 2 · seed 42 · pa
 | module | unrelated mean cosine | 0.585 | 0.000 |
 | module | gap (paraphrase minus unrelated) | 0.282 | 0.000 |
 | module | paraphrase beats unrelated (pairs) | 100.0% | 0.000 |
-| module | embedding time per chunk (ms) | 287.221 | 145.326 |
+| module | embedding time per chunk (ms) | 272.011 | 116.876 |
 | module | determinism: largest difference | 0.000 | 0.000 |
 | component | recall@3 | 0.883 | 0.000 |
 | component | recall@3 change with typos | -0.333 | 0.000 |
 | component | recall@5 | 0.917 | 0.000 |
 | component | recall@5 change with typos | -0.333 | 0.000 |
 | component | MRR | 0.784 | 0.000 |
-| component | MRR change with typos | -0.282 | 0.000 |
+| component | MRR change with typos | -0.266 | 0.000 |
 | component | nDCG@5 | 0.979 | 0.000 |
 | component | nDCG@5 change with typos | -0.293 | 0.000 |
-| e2e | faithfulness (LLM judge) | 100.0% | 0.000 |
 | e2e | abstention correctness | 100.0% | 0.000 |
-| e2e | citation validity | 100.0% | 0.000 |
-| e2e | false abstentions on answerable | 80.0% | 0.400 |
-| e2e | answer contains expected text | 66.7% | 0.000 |
-| e2e | latency p50 (s) | 0.530 | 0.060 |
-| e2e | latency p95 (s) | 7.772 | 14.358 |
+| e2e | false abstentions on answerable | 100.0% | 0.000 |
+| e2e | latency p50 (s) | 0.504 | 0.009 |
+| e2e | latency p95 (s) | 0.618 | 0.036 |
 
 recall@5 by question kind:
 
